@@ -55,7 +55,7 @@
 			"servertype": "openocd",
 			"configFiles": [
 				"interface/jlink.cfg",
-				"${workspaceFolder}/stm32f4x_swd.cfg"
+				"${workspaceFolder}/stm32h7x_swd.cfg"
 			],
 			"rttConfig": {
 				"enabled": true,
